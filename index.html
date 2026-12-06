@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pulso &amp; Tópicos — Blog editorial de videojuegos, música, tecnología y curiosidades</title>
+  <meta name="description" content="Blog editorial moderno sobre mundos abiertos en videojuegos, bandas sonoras memorables, inteligencia artificial práctica y curiosidades cotidianas.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-title">Pulso <span>&amp;</span> Tópicos</span>
+        <span class="brand-subtitle">Cultura digital, sonido y asombro cotidiano</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+          <li><a class="nav-link" href="entradas.html">Entradas</a></li>
+          <li><a class="nav-link" href="temas.html">Temas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal" class="container">
+    <!-- Artículo principal destacado -->
+    <section class="featured-section" aria-labelledby="titulo-destacado">
+      <div class="section-header">
+        <h2>Artículo destacado</h2>
+        <span class="section-kicker">Edición de la semana</span>
+      </div>
+
+      <article class="featured-card">
+        <div class="featured-body">
+          <span class="featured-label">Lectura principal</span>
+          <a class="topic-tag tag-gaming" href="temas.html#gaming">Gaming</a>
+          <h1 id="titulo-destacado" class="featured-title">
+            El arte de perderse sin brújula: por qué los mejores mundos abiertos confían en tu curiosidad
+          </h1>
+          <p class="featured-excerpt">
+            De las colinas silenciosas de <em>Breath of the Wild</em> a las ruinas verticales de <em>Elden Ring</em>,
+            los mapas más memorables no son los que te llenan la pantalla de iconos, sino los que te invitan a mirar
+            el horizonte y preguntarte qué habrá detrás de aquella torre.
+          </p>
+          <div class="article-meta">
+            <span>Por Lucía Mendoza</span>
+            <span class="meta-dot">8 min de lectura</span>
+            <span class="meta-dot">Videojuegos y diseño</span>
+          </div>
+          <div class="featured-actions">
+            <a class="btn btn-primary" href="entradas.html#mundos-abiertos">Leer ensayo completo</a>
+            <a class="text-link" href="temas.html#gaming">Explorar tópico Gaming &rarr;</a>
+          </div>
+        </div>
+
+        <figure class="art-frame">
+          <svg viewBox="0 0 640 440" role="img" aria-label="Ilustración editorial de un paisaje montañoso minimalista con un sendero sinuoso hacia una torre lejana">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#e0f2fe"/>
+                <stop offset="100%" stop-color="#fef3c7"/>
+              </linearGradient>
+              <linearGradient id="hillBack" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0f766e"/>
+                <stop offset="100%" stop-color="#115e59"/>
+              </linearGradient>
+            </defs>
+            <rect width="640" height="440" fill="url(#skyGrad)"/>
+            <circle cx="485" cy="105" r="46" fill="#f59e0b" opacity="0.85"/>
+            <path d="M0 285 Q160 190 330 255 T640 220 L640 440 L0 440 Z" fill="#99f6e4" opacity="0.65"/>
+            <path d="M0 320 Q180 245 370 300 T640 275 L640 440 L0 440 Z" fill="url(#hillBack)"/>
+            <path d="M0 385 Q240 335 420 380 T640 355 L640 440 L0 440 Z" fill="#134e4a"/>
+            <!-- Torre lejana como punto de interés visual -->
+            <rect x="462" y="196" width="16" height="58" rx="2" fill="#1a1917"/>
+            <polygon points="457,196 470,174 483,196" fill="#c2410c"/>
+            <!-- Sendero sinuoso -->
+            <path d="M235 440 C255 395, 325 385, 340 345 C355 305, 420 290, 466 254" fill="none" stroke="#f8f6f1" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10"/>
+          </svg>
+          <figcaption class="art-caption">
+            Ilustración conceptual: la silueta en el horizonte reemplaza la lista de tareas.
+          </figcaption>
+        </figure>
+      </article>
+    </section>
+
+    <!-- Cuadrícula principal: Artículos recientes + Aside Tópicos populares -->
+    <div class="home-grid">
+      <section aria-labelledby="titulo-recientes">
+        <div class="section-header">
+          <h2 id="titulo-recientes">Artículos recientes</h2>
+          <a class="text-link" href="entradas.html">Ver todas las entradas &rarr;</a>
+        </div>
+
+        <div class="articles-grid">
+          <!-- Tarjeta 1: Música -->
+          <article class="article-card">
+            <div class="card-visual">
+              <svg viewBox="0 0 480 220" role="img" aria-label="Ilustración abstracta de ondas sonoras y un vinilo minimalista">
+                <rect width="480" height="220" fill="#f3e8ff"/>
+                <circle cx="155" cy="110" r="68" fill="#1a1917"/>
+                <circle cx="155" cy="110" r="48" fill="none" stroke="#4a4740" stroke-width="1.5"/>
+                <circle cx="155" cy="110" r="24" fill="#7e22ce"/>
+                <circle cx="155" cy="110" r="6" fill="#f8f6f1"/>
+                <g fill="#7e22ce" opacity="0.85">
+                  <rect x="260" y="92" width="10" height="36" rx="5"/>
+                  <rect x="282" y="66" width="10" height="88" rx="5"/>
+                  <rect x="304" y="48" width="10" height="124" rx="5"/>
+                  <rect x="326" y="78" width="10" height="64" rx="5"/>
+                  <rect x="348" y="58" width="10" height="104" rx="5"/>
+                  <rect x="370" y="88" width="10" height="44" rx="5"/>
+                  <rect x="392" y="72" width="10" height="76" rx="5"/>
+                </g>
+              </svg>
+            </div>
+            <div class="card-content">
+              <a class="topic-tag tag-musica" href="temas.html#musica">Música</a>
+              <h3 class="card-title">
+                <a href="entradas.html#bandas-sonoras">Acordes que cuentan la historia: el silencio en las bandas sonoras</a>
+              </h3>
+              <p class="card-excerpt">
+                Desde el ronroco íntimo de Gustavo Santaolalla en <em>The Last of Us</em> hasta el banjo espacial de
+                <em>Outer Wilds</em>, analizamos por qué tres notas bien colocadas pesan más que una orquesta entera.
+              </p>
+              <div class="card-footer">
+                <span class="article-meta">6 min &middot; Mateo Ríos</span>
+                <a class="text-link" href="entradas.html#bandas-sonoras">Leer &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 2: Tecnología / IA -->
+          <article class="article-card">
+            <div class="card-visual">
+              <svg viewBox="0 0 480 220" role="img" aria-label="Ilustración geométrica de nodos conectados representando inteligencia artificial cotidiana">
+                <rect width="480" height="220" fill="#dbeafe"/>
+                <g stroke="#1d4ed8" stroke-width="2.5" opacity="0.55">
+                  <line x1="110" y1="70" x2="235" y2="110"/>
+                  <line x1="110" y1="155" x2="235" y2="110"/>
+                  <line x1="235" y1="110" x2="365" y2="65"/>
+                  <line x1="235" y1="110" x2="365" y2="155"/>
+                  <line x1="235" y1="110" x2="235" y2="42"/>
+                </g>
+                <circle cx="110" cy="70" r="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="4"/>
+                <circle cx="110" cy="155" r="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="4"/>
+                <circle cx="235" cy="42" r="13" fill="#ffffff" stroke="#1d4ed8" stroke-width="4"/>
+                <circle cx="235" cy="110" r="26" fill="#1d4ed8"/>
+                <circle cx="235" cy="110" r="10" fill="#dbeafe"/>
+                <circle cx="365" cy="65" r="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="4"/>
+                <circle cx="365" cy="155" r="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="4"/>
+              </svg>
+            </div>
+            <div class="card-content">
+              <a class="topic-tag tag-tecnologia" href="temas.html#tecnologia">Tecnología</a>
+              <h3 class="card-title">
+                <a href="entradas.html#ia-herramientas">IA sin ruido: dónde los modelos actuales ahorran horas y dónde siguen fallando</a>
+              </h3>
+              <p class="card-excerpt">
+                Más allá del entusiasmo y del pánico, un repaso práctico a la inteligencia artificial como copiloto de
+                programación, traductor técnico y filtro de notas, frente a sus límites reales de criterio.
+              </p>
+              <div class="card-footer">
+                <span class="article-meta">7 min &middot; Clara Navarro</span>
+                <a class="text-link" href="entradas.html#ia-herramientas">Leer &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 3: Curiosidades cotidianas -->
+          <article class="article-card">
+            <div class="card-visual">
+              <svg viewBox="0 0 480 220" role="img" aria-label="Ilustración estilizada de una taza de café con ondas de calor y un reloj minimalista">
+                <rect width="480" height="220" fill="#fef3c7"/>
+                <path d="M165 95 h110 v62 a42 42 0 0 1 -42 42 h-26 a42 42 0 0 1 -42 -42 z" fill="#ffffff" stroke="#b45309" stroke-width="4"/>
+                <path d="M275 112 h20 a18 18 0 0 1 0 36 h-20" fill="none" stroke="#b45309" stroke-width="4"/>
+                <path d="M195 76 c-8 -12 8 -22 0 -34" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M222 76 c-8 -12 8 -22 0 -34" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M249 76 c-8 -12 8 -22 0 -34" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+                <circle cx="345" cy="70" r="24" fill="none" stroke="#b45309" stroke-width="3" stroke-dasharray="5 5"/>
+              </svg>
+            </div>
+            <div class="card-content">
+              <a class="topic-tag tag-curiosidades" href="temas.html#curiosidades">Curiosidades</a>
+              <h3 class="card-title">
+                <a href="entradas.html#curiosidades-cotidianas">El efecto puerta y el sonido del café: pequeños misterios del día a día</a>
+              </h3>
+              <p class="card-excerpt">
+                ¿Por qué olvidas a qué fuiste a la cocina al cruzar el umbral, y por qué el agua caliente suena más grave
+                al caer en una taza? Ciencia sencilla detrás de rutinas que damos por sentadas.
+              </p>
+              <div class="card-footer">
+                <span class="article-meta">5 min &middot; Diego Salgado</span>
+                <a class="text-link" href="entradas.html#curiosidades-cotidianas">Leer &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tarjeta 4: Gaming + Tecnología -->
+          <article class="article-card">
+            <div class="card-visual">
+              <svg viewBox="0 0 480 220" role="img" aria-label="Ilustración minimalista de un mando geométrico y cuadrícula espacial">
+                <rect width="480" height="220" fill="#ccfbf1"/>
+                <rect x="130" y="68" width="220" height="92" rx="46" fill="#0f766e"/>
+                <circle cx="185" cy="114" r="20" fill="#f8f6f1"/>
+                <rect x="181" y="102" width="8" height="24" rx="2" fill="#0f766e"/>
+                <rect x="173" y="110" width="24" height="8" rx="2" fill="#0f766e"/>
+                <circle cx="290" cy="100" r="7" fill="#fef3c7"/>
+                <circle cx="308" cy="114" r="7" fill="#dbeafe"/>
+                <circle cx="290" cy="128" r="7" fill="#f3e8ff"/>
+                <circle cx="272" cy="114" r="7" fill="#c2410c"/>
+              </svg>
+            </div>
+            <div class="card-content">
+              <a class="topic-tag tag-gaming" href="temas.html#gaming">Gaming</a>
+              <h3 class="card-title">
+                <a href="entradas.html#rutinas-npc">Cuando los NPC tienen agenda propia: vivir en un mundo que no te espera</a>
+              </h3>
+              <p class="card-excerpt">
+                De los campamentos de <em>Red Dead Redemption 2</em> a los ciclos de reloj de <em>Majora's Mask</em>,
+                cómo las rutinas de los personajes secundarios convierten un escenario en un lugar habitable.
+              </p>
+              <div class="card-footer">
+                <span class="article-meta">6 min &middot; Lucía Mendoza</span>
+                <a class="text-link" href="entradas.html#rutinas-npc">Leer &rarr;</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Barra lateral: Tópicos populares -->
+      <aside class="popular-aside" aria-labelledby="titulo-topicos-populares">
+        <h2 id="titulo-topicos-populares">Tópicos populares</h2>
+        <p class="aside-intro">
+          Explora las cuatro líneas editoriales que marcan el pulso de nuestra publicación.
+        </p>
+
+        <ul class="topic-list">
+          <li class="topic-item">
+            <div class="topic-item-head">
+              <a class="topic-tag tag-gaming" href="temas.html#gaming">Gaming</a>
+              <span class="topic-count">2 entradas</span>
+            </div>
+            <p>Mundos abiertos, diseño sin marcadores, narrativa ambiental y mecánicas emergentes.</p>
+            <a class="text-link" href="temas.html#gaming">Ir a Gaming &rarr;</a>
+          </li>
+
+          <li class="topic-item">
+            <div class="topic-item-head">
+              <a class="topic-tag tag-musica" href="temas.html#musica">Música</a>
+              <span class="topic-count">1 entrada</span>
+            </div>
+            <p>Bandas sonoras de cine y videojuegos, motivos musicales y acústica emocional.</p>
+            <a class="text-link" href="temas.html#musica">Ir a Música &rarr;</a>
+          </li>
+
+          <li class="topic-item">
+            <div class="topic-item-head">
+              <a class="topic-tag tag-tecnologia" href="temas.html#tecnologia">Tecnología</a>
+              <span class="topic-count">1 entrada</span>
+            </div>
+            <p>Inteligencia artificial aplicada, herramientas de software y criterio humano.</p>
+            <a class="text-link" href="temas.html#tecnologia">Ir a Tecnología &rarr;</a>
+          </li>
+
+          <li class="topic-item">
+            <div class="topic-item-head">
+              <a class="topic-tag tag-curiosidades" href="temas.html#curiosidades">Curiosidades</a>
+              <span class="topic-count">1 entrada</span>
+            </div>
+            <p>Psicología de la memoria, física de la cocina y detalles invisibles de la vida diaria.</p>
+            <a class="text-link" href="temas.html#curiosidades">Ir a Curiosidades &rarr;</a>
+          </li>
+        </ul>
+
+        <div class="aside-note">
+          <h3>Nota de edición</h3>
+          <p>
+            ¿Prefieres leer de corrido? Reúne todas nuestras crónicas largas y columnas de opinión en un solo recorrido.
+          </p>
+          <a class="text-link" href="entradas.html">Abrir sala de lectura &rarr;</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>Pulso &amp; Tópicos</h3>
+          <p>
+            Revista digital independiente dedicada a pensar con calma sobre videojuegos, bandas sonoras, tecnología
+            cotidiana y pequeñas maravillas del día a día.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="entradas.html">Entradas y análisis</a></li>
+            <li><a href="temas.html">Mapa de temas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tópicos</h4>
+          <ul>
+            <li><a href="temas.html#gaming">Videojuegos y mundos abiertos</a></li>
+            <li><a href="temas.html#musica">Música y bandas sonoras</a></li>
+            <li><a href="temas.html#tecnologia">Tecnología e IA</a></li>
+            <li><a href="temas.html#curiosidades">Curiosidades cotidianas</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Pulso &amp; Tópicos. Publicación editorial estática.</span>
+        <span>Hecho con HTML5 semántico y CSS3 puro.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
