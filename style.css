@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* ==========================================================================
    Pulso & Tópicos — Hoja de estilos principal
    Editorial moderna, CSS3 puro y diseño adaptable (responsive)
@@ -277,7 +278,7 @@ p {
 }
 
 .meta-dot::before {
-  content: "•";
+  content: "\2022";
   margin-right: 0.55rem;
 }
 
@@ -839,7 +840,7 @@ main {
   font-size: 0.94rem;
 }
 
-.focus-highlights li + li {
+.focus-highlights li+li {
   margin-top: 0.4rem;
 }
 
@@ -1038,6 +1039,7 @@ main {
 }
 
 @media (max-width: 720px) {
+
   .articles-grid,
   .topics-focus-grid,
   .footer-grid {
